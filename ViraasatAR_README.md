@@ -1,6 +1,6 @@
 # 🏛️ ViraasatAR — Immersive AR Platform for India's Cultural Heritage
 
-> *Viraasат (विरासत) — Heritage in Hindi*
+> *Viraasаm (विरासत) — Heritage in Hindi*
 
 Explore. Experience. Preserve.
 A web platform that brings India's rich cultural heritage to life through **Augmented Reality**, **video travel guides**, **multilingual access**, and **workshop bookings** — built for every Indian, everywhere.
@@ -8,7 +8,7 @@ A web platform that brings India's rich cultural heritage to life through **Augm
 ---
 
 ## 🔗 Live Website
-👉 [Visit ViraasatAR](#) ← *Replace with your Wix URL*
+https://laaatrail.wixsite.com/cultural-hub  
 
 ---
 
@@ -74,13 +74,6 @@ Impact     →   Cultural preservation + Education + Tourism + Community
 
 ---
 
-## 📸 Screenshots
-
-> *(Add screenshots of your website pages here)*
-> Home page, AR exploration page, Workshop booking, Video guides
-
----
-
 ## 🌍 Accessibility Focus
 
 ViraasatAR is specifically optimised for:
@@ -88,15 +81,6 @@ ViraasatAR is specifically optimised for:
 - ✅ **Multiple Indian languages**
 - ✅ Mobile-friendly design
 - ✅ Inclusive UI for users across urban and rural India
-
----
-
-## 🔬 Research Connection
-
-ViraasatAR is part of the broader **Cultural Hub ecosystem** — an AI-integrated knowledge and cultural platform that formed the basis of a research paper accepted at the **Vedant Knowledge Systems National Conference** (Feb 2026):
-
-> *"Cultural Hub: An AI-Integrated Digital Knowledge Publishing Framework for Author Empowerment and Knowledge Democratisation towards Viksit Bharat"*
-> **Vidhyayana Journal** | [vidhyayanaejournal.org](https://vidhyayanaejournal.org/index.php/journal)
 
 ---
 
@@ -115,9 +99,6 @@ ViraasatAR is part of the broader **Cultural Hub ecosystem** — an AI-integrate
 - 3rd Year B.Tech Computer Engineering
 - Stanley College of Engineering and Technology for Women, Hyderabad
 - 📧 lahariwork6@gmail.com
-- 🔗 [LinkedIn](#) ← *Add your LinkedIn URL*
-- 💻 [GitHub](#) ← *Add your GitHub URL*
-
 ---
 
 ## 📄 License
